@@ -16,7 +16,7 @@ Referral: https://make.fun/r/xk7vph3j
 python3 main.py
 ```
 
-This writes the recipe to `/output/entry.txt` (996 characters, inside the 1–1000 character gate).
+This writes the recipe to `/output/entry.txt` (991 characters, inside the 1–1000 character gate).
 
 ---
 
